@@ -1,8 +1,8 @@
 # DLA-CW Decoder rev.01
 
-**Low-tech communication, high-tech engineering.**
+**Low-level communication, high-tech engineering.**
 
-ローテク研究会 / JP7DLA
+ローレベル研究会 / JP7DLA
 
 Raspberry Pi Pico（RP2040）を使った、アマチュア無線用の独立型CW（モールス符号）受信デコーダー。無線機のAF出力からリアルタイムで復号し、タッチ付きTFTに表示します。PC不要で動作し、USBシリアルによるモニターにも対応します。
 
